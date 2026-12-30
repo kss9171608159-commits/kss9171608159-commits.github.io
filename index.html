@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>КартЭдит — контроль качества данных телеметрии</title>
-<meta name="description" content="Настольное ПО для анализа и коррекции данных телеметрии в формате .asc3. Организациям — договор, счёт и акт, безналичный расчёт. Файлы обрабатываются на вашем компьютере.">
+<title>КартЭдит — редактор картограмм ASC3</title>
+<meta name="description" content="Настольное ПО для анализа и коррекции данных телеметрии в формате .asc3. Описание возможностей, документация, загрузка и помощь разработчика. Файлы обрабатываются на вашем компьютере.">
 <meta name="theme-color" content="#0b1626">
-<meta property="og:title" content="КартЭдит — контроль качества данных телеметрии">
+<meta property="og:title" content="КартЭдит — редактор картограмм ASC3">
 <meta property="og:description" content="Коррекция помех и ошибок расшифровки в картограммах .asc3. Офлайн, на вашем компьютере.">
 <meta property="og:image" content="https://kartedit.ru/assets/editor.webp">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
@@ -175,7 +175,7 @@
                border:1px solid var(--card-line); color:var(--tx); }
   @container (min-width:420px) { .card h3 { font-size:1.2rem; } }
 
-  /* ---------- Законность ---------- */
+  /* ---------- Правила работы ---------- */
   .legal { position:relative; border-radius:var(--r-lg); padding:56px; color:#e7edf6; overflow:hidden;
            background:radial-gradient(700px 400px at 100% 0%,rgba(240,180,76,.16),transparent 60%),
                       radial-gradient(600px 400px at 0% 100%,rgba(61,139,253,.2),transparent 60%),var(--navy-800); }
@@ -646,11 +646,10 @@
     <a class="brand" href="#" aria-label="КартЭдит — на главную"><svg><use href="#logo"/></svg><b>Карт<span>Эдит</span></b></a>
     <nav class="links" aria-label="Разделы">
       <a href="#features">Возможности</a>
-      <a href="#story">В работе</a>
-      <a href="#legal">Законность</a>
-      <a href="#who">Для кого</a>
-      <a href="#price">Цена</a>
+      <a href="#story">Как пользоваться</a>
+      <a href="/download">Скачать</a>
       <a href="#faq">Вопросы</a>
+      <a href="/contact/">Контакты</a>
     </nav>
     <div class="nav-act">
       <button class="icon-btn kbtn" id="palbtn" type="button" aria-label="Быстрый переход">Ctrl K</button>
@@ -662,12 +661,10 @@
 </header>
 <div id="menu" popover>
   <a href="#features">Возможности</a>
-  <a href="#story">В работе</a>
-  <a href="#keys">Управление</a>
-  <a href="#legal">Законность</a>
-  <a href="#who">Для кого</a>
-  <a href="#price">Цена</a>
-  <a href="#faq">Вопросы</a>
+      <a href="#story">Как пользоваться</a>
+      <a href="/download">Скачать</a>
+      <a href="#faq">Вопросы</a>
+      <a href="/contact/">Контакты</a>
   <a href="/demo">Демо в браузере</a>
 </div>
 
@@ -676,27 +673,23 @@
   <canvas id="ribbon" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="hero-in">
-      <div class="eyebrow"><i></i><span>Версия <span id="ver">1.0.5</span> · Windows 10+ · работает офлайн</span></div>
-      <h1><span class="w" style="--i:0">Чистые</span> <span class="w" style="--i:1">картограммы</span> <span class="grad"><span class="w" style="--i:2;--k:0">без</span> <span class="w" style="--i:3;--k:1">помех</span> <span class="w" style="--i:4;--k:2">и</span> <span class="w" style="--i:5;--k:3">ошибок</span> <span class="w" style="--i:6;--k:4">расшифровки</span></span></h1>
-      <p class="lead">Редактор картограмм <b>.asc3</b> для ГТИ и ремонта скважин.
-      Работает на вашем компьютере, файлы никуда не уходят.</p>
+      <div class="eyebrow"><i></i><span>Версия <span id="ver">1.0.6</span> · Windows 10/11 · локальная обработка</span></div>
+      <h1><span class="w" style="--i:0">Редактор</span> <span class="w" style="--i:1">картограмм</span> <span class="grad"><span class="w" style="--i:2;--k:0">ASC3</span> <span class="w" style="--i:3;--k:1">для</span> <span class="w" style="--i:4;--k:2">Windows</span></span></h1>
+      <p class="lead">Настольная программа для инженеров КРС и ПРС. Просматривайте графики и числовые данные регистраторов, выделяйте интервалы и проверяйте результаты обработки. Основные операции с файлами <b>.asc3</b> выполняются на вашем компьютере.</p>
       <div class="btns">
         <a class="btn gold mag" href="/demo">Попробовать в браузере <svg><use href="#i-arrow"/></svg></a>
-        <a class="btn ghost mag" href="/download"><svg><use href="#i-down"/></svg> Скачать: 2 недели бесплатно</a>
+        <a class="btn ghost mag" href="/download"><svg><use href="#i-down"/></svg> Скачать КартЭдит</a>
       </div>
 
-      <!-- ========== ДИЗАЙНЕРСКИЙ БАННЕР АКЦИИ: 2 НЕДЕЛИ БЕСПЛАТНО ========== -->
+      <!-- ========== ОЗНАКОМИТЕЛЬНЫЙ РЕЖИМ ========== -->
       <div class="promo-banner" id="promo-trial">
         <div class="promo-tag">
           <span class="promo-dot"></span>
-          <span>Специальное предложение · Без срока окончания</span>
+          <span>Ознакомительный режим</span>
         </div>
-        <h2 class="promo-h">2 недели полного доступа бесплатно</h2>
+        <h2 class="promo-h">Как познакомиться с программой</h2>
         <p class="promo-desc">
-          Оцените все возможности КартЭдит в реальной работе без ограничений. 
-          После установки отправьте свой «Код компьютера» на 
-          <a href="mailto:support@kartedit.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%B0%20%D0%BD%D0%B0%202%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8&body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%D0%9F%D1%80%D0%BE%D1%88%D1%83%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%20%D0%BD%D0%B0%202%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8.%0A%D0%9C%D0%BE%D0%B9%20%D0%BA%D0%BE%D0%B4%20%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%B0%20(HWID)%3A%20">support@kartedit.ru</a>
-          — мы активируем полнофункциональную версию <b>бесплатно на 2 недели</b> с момента выдачи ключа.
+          В браузере можно изучить интерфейс на учебных данных. В настольной версии можно открыть собственный файл и попробовать инструменты в пределах ознакомительного режима. В ознакомительном режиме сохранение и экспорт результата недоступны.
         </p>
         <div class="promo-steps">
           <div class="p-step">
@@ -705,11 +698,11 @@
           </div>
           <div class="p-step">
             <span class="p-num">2</span>
-            <span class="p-txt"><b>Скопируйте</b> код ПК в окне активации</span>
+            <span class="p-txt"><b>Откройте</b> картограмму для ознакомления</span>
           </div>
           <div class="p-step">
             <span class="p-num">3</span>
-            <span class="p-txt"><b>Отправьте</b> нам на почту и получите ключ на 2 недели</span>
+            <span class="p-txt"><b>Изучите</b> графики и инструменты программы</span>
           </div>
         </div>
         <div class="promo-actions">
@@ -717,8 +710,8 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Скачать КартЭдит
           </a>
-          <a class="promo-btn-sec" href="mailto:support@kartedit.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%B0%20%D0%BD%D0%B0%202%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8&body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%D0%9F%D1%80%D0%BE%D1%88%D1%83%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%20%D0%BD%D0%B0%202%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8.%0A%D0%9C%D0%BE%D0%B9%20%D0%BA%D0%BE%D0%B4%20%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%B0%20(HWID)%3A%20">
-            ✉ Отправить код на support@kartedit.ru &rarr;
+          <a class="promo-btn-sec" href="/demo">
+            Попробовать в браузере &rarr;
           </a>
         </div>
       </div>
@@ -732,7 +725,7 @@
     <div class="bar"><i></i><i></i><i></i><span>КартЭдит — демо-картограмма: сутки ремонта, синтетические данные</span></div>
     <img src="/assets/editor.webp" width="1600" height="955" alt="Окно КартЭдит: дерево суток слева, график каналов веса, давления и глубины, таблица значений внизу" fetchpriority="high">
   </div>
-  <p class="caption">Окно программы на синтетических данных. То же самое — <a href="/demo">в браузере</a>.</p>
+  <p class="caption">Пример интерфейса на учебных данных. <a href="/demo">Интерактивное демо</a> работает в браузере и не заменяет настольную программу.</p>
 </div>
 
 <section id="features">
@@ -744,16 +737,16 @@
     <div class="bento">
       <div class="card wide rv"><div class="ic"><svg><use href="#i-wave"/></svg></div>
         <h3>Стёрка и сглаживание</h3>
-        <p>Убирают выбросы и провалы датчиков. Правка точечная, в таблице видно каждое значение.</p></div>
+        <p>Инструменты выделения и обработки значений в выбранных участках. Результат можно посмотреть на графике и в таблице.</p></div>
       <div class="card wide rv"><div class="ic"><svg><use href="#i-gauge"/></svg></div>
-        <h3>Калибровка по каналам</h3>
-        <p>Исправляет ошибки калибровки и расшифровки в одном канале, не трогая остальные.</p></div>
+        <h3>Работа с каналами</h3>
+        <p>Можно выбирать каналы измерения и проверять значения в конкретном интервале.</p></div>
       <div class="card wide rv"><div class="ic"><svg><use href="#i-file"/></svg></div>
-        <h3>Запись в .asc3</h3>
-        <p>Файл сохраняется в исходном формате: штатное ПО открывает его без конвертации.</p></div>
+        <h3>Работа с форматом .asc3</h3>
+        <p>Просмотр данных формата ASC3. Результаты сохранения проверяйте в штатном ПО для своего регистратора; не заменяйте исходный файл.</p></div>
       <div class="card wide rv"><div class="ic"><svg><use href="#i-cal"/></svg></div>
-        <h3>Многосуточные файлы</h3>
-        <p>Границы суток, быстрый переход к интервалу. График и таблица синхронны.</p></div>
+        <h3>Навигация во времени</h3>
+        <p>Выбор временного интервала, масштабирование графика и просмотр значений в таблице.</p></div>
     </div>
   </div>
 </section>
@@ -761,22 +754,22 @@
 <section id="story">
   <div class="wrap">
     <div class="rv">
-      <div class="kicker">В работе</div>
-      <h2>От файла с помехами до проверенного результата</h2>
-      <p class="sub">Листайте: график справа показывает каждый шаг. Сигнал нарисован кодом страницы, это не файл заказчика.</p>
+      <div class="kicker">Как пользоваться</div>
+      <h2>Знакомство с графиком и таблицей</h2>
+      <p class="sub">Учебный пример показывает элементы управления и работу с участком графика. Это искусственные данные, а не запись реального ремонта.</p>
     </div>
     <div class="story">
       <div class="story-steps">
         <article class="st" data-step="0"><div class="num">ШАГ 1</div><h3>Открыли файл</h3>
-          <p>Все каналы на одном графике. Помехи видно сразу: выбросы, провал датчика, сдвиг калибровки.</p></article>
+          <p>Оцените доступные каналы и временной интервал. Необычное значение само по себе ещё не доказывает ошибку датчика.</p></article>
         <article class="st" data-step="1"><div class="num">ШАГ 2</div><h3>Выделили участок</h3>
           <p>Выделение мышью, масштаб под курсором.</p>
           <div class="kc"><kbd>Shift</kbd><i>+</i><kbd>ЛКМ ↔</kbd> &nbsp; <kbd>Alt</kbd><i>+</i><kbd>колесо</kbd></div></article>
         <article class="st" data-step="2"><div class="num">ШАГ 3</div><h3>Исправили</h3>
-          <p>Стёрка, сглаживание или правка в таблице. Любое действие отменяется.</p>
+          <p>Изучите инструмент и визуально проверьте результат на учебных данных.</p>
           <div class="kc"><kbd>Ctrl</kbd><i>+</i><kbd>Z</kbd></div></article>
         <article class="st" data-step="3"><div class="num">ШАГ 4</div><h3>Сравнили с исходником</h3>
-          <p>Кнопка «⇄» показывает, что изменилось, и возвращает любой участок. Исправленными остаются только места с дефектами, остальной сигнал не трогается.</p></article>
+          <p>Проверьте различия и сохраните исходную запись отдельно. Перед использованием результата в рабочем процессе убедитесь в его корректности.</p></article>
       </div>
       <div class="story-stage">
         <div class="stage-card">
@@ -793,7 +786,7 @@
     <div class="center rv">
       <div class="kicker">Управление</div>
       <h2>Работает с клавиатуры и мыши</h2>
-      <p class="sub">Нажмите клавиши: они подсветятся. В программе действуют те же сочетания.</p>
+      <p class="sub">Нажмите клавиши, чтобы увидеть подсказки. Версия программы и активный инструмент могут влиять на действие сочетания.</p>
     </div>
     <div class="keys rv">
       <div class="krow"><div class="kcaps"><kbd data-k="ctrl">Ctrl</kbd><i>+</i><kbd data-k="z">Z</kbd></div><span>Отменить действие</span></div>
@@ -811,14 +804,14 @@
 <section id="legal">
   <div class="wrap">
     <div class="legal rv">
-      <div class="kicker">Законность</div>
-      <h2>Коррекция, а не искажение</h2>
-      <p class="sub">Помеха датчика уже делает картограмму недостоверной. Каждая правка видна, условия применения закреплены в договоре.</p>
+      <div class="kicker">Правила работы</div>
+      <h2>Ответственная работа с данными</h2>
+      <p class="sub">Сохраните неизменный исходный файл. Отделяйте первичные показания регистратора от расчётных и исправленных данных. Оценка технической применимости и документирование изменений остаются за ответственным специалистом.</p>
       <div class="legal-grid two">
-        <div class="legal-item"><h3><svg><use href="#i-undo"/></svg>История изменений</h3>
-          <p>Действие отменяется <kbd>Ctrl</kbd>+<kbd>Z</kbd> и возвращается <kbd>Ctrl</kbd>+<kbd>X</kbd>. В файл пишется только по команде «Сохранить».</p></div>
-        <div class="legal-item"><h3><svg><use href="#i-doc"/></svg>Ограничение в договоре</h3>
-          <p>По <a href="/offer">оферте</a> (пп. 3.1–3.2) ПО служит для коррекции и анализа данных; умышленное искажение показателей запрещено.</p></div>
+        <div class="legal-item"><h3><svg><use href="#i-undo"/></svg>Проверка результата</h3>
+          <p>Перед сохранением проверьте значения и выбранный интервал. Для сравнения храните оригинальный файл отдельно от рабочей копии.</p></div>
+        <div class="legal-item"><h3><svg><use href="#i-doc"/></svg>Границы применения</h3>
+          <p>Программа предназначена для анализа и обоснованной коррекции данных. Нельзя выдавать расчётные или изменённые значения за фактические показания регистратора.</p></div>
       </div>
     </div>
   </div>
@@ -828,37 +821,37 @@
   <div class="wrap">
     <div class="rv">
       <div class="kicker">Для кого</div>
-      <h2>Что важно инженеру, СБ и бухгалтерии</h2>
+      <h2>Что важно специалистам</h2>
     </div>
     <div class="tabs" role="tablist" aria-label="Для кого">
       <button role="tab" id="t1" aria-controls="p1" aria-selected="true">Инженеру</button>
       <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Службе безопасности</button>
-      <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Бухгалтерии</button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Пользователю</button>
     </div>
     <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
-      <div><h3>Минуты вместо часа ручной правки</h3>
+      <div><h3>Анализ на графике и в таблице</h3>
         <ul>
-          <li><svg><use href="#i-check"/></svg><span>Выделили участок, убрали выброс: таблица обновилась сразу.</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Калибровка правится в одном канале, соседние не меняются.</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Пробный период идёт на ваших файлах и вашем компьютере.</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Выделяйте нужные интервалы и проверяйте значения.</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Выбирайте каналы и сопоставляйте графическое и числовое представление.</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Ознакомительный режим на ваших файлах и вашем компьютере; сохранение и экспорт — при действующей полной лицензии.</span></li>
         </ul></div>
       <div class="art" aria-hidden="true"><svg viewBox="0 0 300 200"><rect x="10" y="20" width="280" height="160" rx="14" fill="var(--bg-2)" stroke="var(--card-line)"/><path d="M30 140 L45 90 L55 150 L65 70 L78 130 L90 110 C120 110 125 60 150 60 S190 120 220 120 S260 80 275 80" fill="none" stroke="var(--signal)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="88" y="40" width="190" height="120" rx="8" fill="rgba(240,180,76,.12)" stroke="var(--gold)" stroke-dasharray="6 5"/></svg></div>
     </div>
     <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
-      <div><h3>Данные остаются внутри периметра</h3>
+      <div><h3>Локальная работа и сетевые обращения</h3>
         <ul>
-          <li><svg><use href="#i-check"/></svg><span>Интернет для работы не нужен: на изолированной машине программа открывает, правит и сохраняет файлы.</span></li>
-          <li><svg><use href="#i-check"/></svg><span>К серверу kartedit.ru она обращается только за статусом ключа (раз в сутки, передаётся отпечаток ключа) и номером версии (раз в трое суток).</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Перечень обращений в формуляре: пришлём до установки. Контрольная сумма установщика — на странице <a href="/checksum">проверки файла</a>.</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Обычный просмотр и редактирование работают без интернета. Сохранение и экспорт доступны при действующей полной лицензии.</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Прежняя версия 1.0.5 может автоматически запрашивать статус ключа по отпечатку и номер версии. В версии 1.0.6 проверка ключа выполняется локально; автоматического запроса статуса нет. Сведения о новом отзыве не поступают автоматически. Проверка обновлений выполняется по кнопке «Проверить обновления».</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Если внутренний регламент требует согласования, запросите сведения о сетевых обращениях установленной версии. Контрольная сумма установщика — на странице <a href="/checksum">проверки файла</a>.</span></li>
         </ul></div>
       <div class="art" aria-hidden="true"><svg viewBox="0 0 300 200"><rect x="70" y="30" width="160" height="110" rx="12" fill="var(--bg-2)" stroke="var(--card-line)" stroke-width="2"/><rect x="120" y="140" width="60" height="14" fill="var(--card-line)"/><rect x="95" y="154" width="110" height="10" rx="5" fill="var(--card-line)"/><path d="M150 58 125 68v18c0 18 12 28 25 32 13-4 25-14 25-32V68z" fill="rgba(47,194,155,.15)" stroke="var(--mint)" stroke-width="3" stroke-linejoin="round"/><path d="m139 87 8 8 15-15" fill="none" stroke="var(--mint)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
     <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
-      <div><h3>Документы для бухгалтерии</h3>
+      <div><h3>Документы и поддержка</h3>
         <ul>
-          <li><svg><use href="#i-check"/></svg><span>Договор-оферта, счёт и акт; чек с ИНН организации для учёта расходов.</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Лицензия на одно рабочее место; в счёт включается нужное число.</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Продавец — самозанятый (НПД), без НДС. Реквизиты — на странице <a href="/requisites">реквизитов</a>.</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Перед установкой ознакомьтесь с лицензионным соглашением.</span></li>
+          <li><svg><use href="#i-check"/></svg><span>О документации, совместимости и лицензии можно узнать у разработчика.</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Сведения о разработчике — на странице <a href="/requisites">контактов</a>.</span></li>
         </ul></div>
       <div class="art" aria-hidden="true"><svg viewBox="0 0 300 200"><path d="M95 25h110v150l-18-12-18 12-18-12-18 12-18-12-20 12z" fill="var(--bg-2)" stroke="var(--card-line)" stroke-width="2" stroke-linejoin="round"/><path d="M115 60h70M115 82h70M115 104h46" stroke="var(--signal)" stroke-width="6" stroke-linecap="round"/><circle cx="190" cy="132" r="22" fill="rgba(240,180,76,.18)" stroke="var(--gold)" stroke-width="3"/><path d="m180 132 7 7 13-13" fill="none" stroke="var(--gold)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
@@ -866,37 +859,11 @@
 </section>
 
 <section id="price">
-  <div class="wrap">
-    <div class="center rv">
-      <div class="kicker">Цена</div>
-      <h2>Срочная лицензия</h2>
-      <p class="sub">Условия — в <a href="/offer">публичной оферте</a>.</p>
-    </div>
+  <div class="wrap"><div class="center rv"><div class="kicker">Документация</div><h2>Загрузка и проверка</h2><p class="sub">Материалы для знакомства с программой и проверки опубликованной версии.</p></div>
     <div class="price-wrap">
-      <div class="price hi rv"><span class="tag">Организациям</span>
-        <h3>По счёту</h3>
-        <div class="amt"><span class="rub">30 000</span> ₽ <small>/ 30 дней · 1 компьютер</small></div>
-        <p class="muted">Без НДС.</p>
-        <ul>
-          <li><svg><use href="#i-check"/></svg><span>От 1 до <span class="maxm">12</span> периодов на нужное число мест</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Ключ письмом не позднее одного рабочего дня после поступления средств (п. 5.2 оферты)</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Перенос на другой компьютер в оплаченный срок бесплатно (п. 4.4)</span></li>
-        </ul>
-        <a class="btn main" href="mailto:support@kartedit.ru?subject=КартЭдит%20—%20счёт%20для%20организации&body=Здравствуйте!%20Прошу%20выставить%20счёт.%0A%0AНаименование%20организации:%0AИНН:%0AКоличество%20рабочих%20мест:%0AСрок%20лицензии:%0AКонтактное%20лицо%20и%20телефон:">Запросить счёт <svg><use href="#i-arrow"/></svg></a>
-      </div>
-      <div class="price rv">
-        <h3>Физическим лицам и ИП</h3>
-        <div class="amt"><span class="rub">30 000</span> ₽ <small>/ 30 дней · 1 компьютер</small></div>
-        <p class="muted">Заявка и реквизиты на сайте.</p>
-        <ul>
-          <li><svg><use href="#i-check"/></svg><span>Срок считается с даты выдачи ключа (п. 2.3)</span></li>
-          <li><svg><use href="#i-check"/></svg><span>2 недели бесплатного полного доступа по коду ПК</span></li>
-        </ul>
-        <a class="btn line" href="/pay">Оформить доступ <svg><use href="#i-arrow"/></svg></a>
-      </div>
-    </div>
-  </div>
-</section>
+      <div class="price hi rv"><span class="tag">Windows</span><h3>Установщик</h3><p class="muted">Опубликованная версия и инструкция по установке.</p><ul><li><svg><use href="#i-check"/></svg><span>Формат .asc3 и локальная обработка.</span></li><li><svg><use href="#i-check"/></svg><span>Перед установкой прочитайте лицензионное соглашение.</span></li></ul><a class="btn main" href="/download">Скачать КартЭдит <svg><use href="#i-arrow"/></svg></a></div>
+      <div class="price rv"><h3>Контрольная сумма</h3><p class="muted">Сверка скачанного файла SHA-256.</p><ul><li><svg><use href="#i-check"/></svg><span>Сведения о версии и размере опубликованного файла.</span></li><li><svg><use href="#i-check"/></svg><span>Инструкция по проверке установщика.</span></li></ul><a class="btn line" href="/checksum">Проверить файл <svg><use href="#i-arrow"/></svg></a></div>
+    </div></div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -905,14 +872,13 @@
       <h2>Частые вопросы</h2>
     </div>
     <div class="faq rv">
-      <details name="faq" open><summary>Данные скважины куда-то уходят?</summary>
-        <p>Нет, всё остаётся на вашем компьютере. Что программа спрашивает у сервера, описано в разделе «Для кого», вкладка «Службе безопасности».</p></details>
-      <details name="faq"><summary>Это законно — редактировать картограмму?</summary>
-        <p>Да, если это коррекция: убрать помеху, исправить ошибку калибровки или расшифровки. Умышленное искажение показателей запрещено лицензией.</p></details>
+      <details name="faq" open><summary>Как обрабатываются картограммы?</summary>
+        <p>При обычной работе настольная программа обрабатывает картограммы локально. В версии 1.0.6 отправка текста отчёта и выбранных границ времени в настроенный вами сервис требует отдельного подтверждения. Архив диагностики вы отправляете сами. О проверках версии и лицензии читайте в <a href="/privacy">политике обработки данных</a>. В браузерном демо нет загрузки рабочих файлов: оно использует учебную картограмму. Перед отправкой материалов в поддержку убедитесь, что у вас есть разрешение владельца данных.</p></details>
+      <details name="faq"><summary>Можно ли использовать изменённую картограмму в отчётности?</summary>
+        <p>Допустимость зависит от назначения документа, требований заказчика, применимых правил и обоснования изменений. Сохраните исходную запись, документируйте исправления, а расчётные данные не выдавайте за измеренные.</p></details>
       <details name="faq"><summary>Это программа от производителя регистратора?</summary>
         <p>Нет. КартЭдит — самостоятельная программа, разработана независимо и не связана с производителем регистратора и его программным обеспечением.</p></details>
-      <details name="faq"><summary>Подписка или покупка навсегда?</summary>
-        <p>Срочная лицензия: 30 дней на один компьютер, сразу можно оплатить от 1 до 12 периодов. Автопродления и бессрочных лицензий нет.</p></details>
+      <details name="faq"><summary>Как получить полную лицензию?</summary><p>Напишите разработчику по адресу <a href="/contact/">support@kartedit.ru</a>. Условия использования согласовываются индивидуально. Лицензионный ключ выдаёт разработчик лично.</p></details><details name="faq"><summary>Где найти инструкцию по установке?</summary><p>Откройте раздел <a href="/download">загрузки</a>, проверьте файл по SHA-256 и ознакомьтесь с условиями лицензионного соглашения в установщике.</p></details>
     </div>
   </div>
 </section>
@@ -920,10 +886,10 @@
 <div class="wrap">
   <div class="cta rv">
     <div>
-      <h2>Нужен счёт для организации?</h2>
-      <p>Пришлите наименование, ИНН и число рабочих мест: вышлем счёт и пробную версию.</p>
+      <h2>Вопрос о программе?</h2>
+      <p>Обращайтесь по вопросам установки, совместимости, лицензий и технической поддержки. Не присылайте рабочие файлы без разрешения их владельца.</p>
     </div>
-    <a class="btn gold" href="mailto:support@kartedit.ru?subject=КартЭдит%20—%20счёт%20для%20организации&body=Здравствуйте!%20Прошу%20выставить%20счёт.%0A%0AНаименование%20организации:%0AИНН:%0AКоличество%20рабочих%20мест:%0AСрок%20лицензии:%0AКонтактное%20лицо%20и%20телефон:">Запросить счёт <svg><use href="#i-arrow"/></svg></a>
+    <a class="btn gold" href="/contact/">Написать разработчику <svg><use href="#i-arrow"/></svg></a>
   </div>
 </div>
 </main>
@@ -937,9 +903,9 @@
         <a href="mailto:support@kartedit.ru">support@kartedit.ru</a><div style="margin-top:6px; font-size:0.8rem; color:var(--mut); line-height:1.4;">Официальный сайт проекта КартЭдит (kartedit.ru).</div></div>
       </div>
       <nav aria-label="Документы">
-        <a href="/offer">Публичная оферта</a>
+        <a href="/offer">Лицензирование и архив</a>
         <a href="/privacy">Политика обработки ПДн</a>
-        <a href="/requisites">Реквизиты и оплата</a>
+        <a href="/requisites">Контакты разработчика</a>
         <a href="/checksum">Проверка установщика</a>
       </nav>
     </div>
@@ -947,20 +913,20 @@
 </footer>
 
 <dialog id="pal" aria-label="Быстрый переход">
-  <input id="palq" type="text" placeholder="Куда перейти?  Например: цена, демо, оферта" autocomplete="off">
+  <input id="palq" type="text" placeholder="Куда перейти?  Например: документация, демо, поддержка" autocomplete="off">
   <ul id="pall">
     <li><a href="#features">Возможности <small>раздел</small></a></li>
     <li><a href="#story">В работе <small>раздел</small></a></li>
     <li><a href="#keys">Управление <small>раздел</small></a></li>
-    <li><a href="#legal">Законность <small>раздел</small></a></li>
+    <li><a href="#legal">Правила работы <small>раздел</small></a></li>
     <li><a href="#who">Для кого <small>раздел</small></a></li>
-    <li><a href="#price">Цена <small>раздел</small></a></li>
+    <li><a href="#price">Документация <small>раздел</small></a></li>
     <li><a href="#faq">Вопросы <small>раздел</small></a></li>
     <li><a href="/demo">Демо в браузере <small>страница</small></a></li>
-    <li><a href="/download">Скачать КартЭдит 1.0.5 <small>файл</small></a></li>
-    <li><a href="/pay">Оформить лицензию / счёт <small>страница</small></a></li>
-    <li><a href="/offer">Публичная оферта <small>документ</small></a></li>
-    <li><a href="/requisites">Реквизиты и оплата <small>документ</small></a></li>
+    <li><a href="/download">Скачать КартЭдит <small>страница</small></a></li>
+    <li><a href="/contact/">Связь с разработчиком <small>страница</small></a></li>
+    <li><a href="/offer">Лицензирование и архив <small>документ</small></a></li>
+    <li><a href="/requisites">Контакты разработчика <small>документ</small></a></li>
   </ul>
 </dialog>
 
@@ -1356,14 +1322,8 @@ window.KE = { signal: function () {
   var menu = document.getElementById("menu");
   if (menu && menu.hidePopover) menu.addEventListener("click", function (e) { if (e.target.tagName === "A") menu.hidePopover(); });
 
-  // Цена и версия — из тех же источников, что и страница оплаты и /download.
+  // Версия — из опубликованных сведений о дистрибутиве.
   if (window.fetch) {
-    fetch("/api/pricing").then(function (r) { return r.ok ? r.json() : null; }).then(function (p) {
-      if (!p || !p.renewal_month_rub) return;
-      var s = String(p.renewal_month_rub).replace(/\B(?=(\d{3})+(?!\d))/g, " ");
-      document.querySelectorAll(".rub").forEach(function (el) { el.textContent = s; });
-      if (p.max_months) document.querySelectorAll(".maxm").forEach(function (el) { el.textContent = p.max_months; });
-    }).catch(function () {});
     fetch("/api/version").then(function (r) { return r.ok ? r.json() : null; }).then(function (v) {
       if (v && v.version) document.getElementById("ver").textContent = v.version;
     }).catch(function () {});

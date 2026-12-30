@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Связь с разработчиком — КартЭдит</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --acc:#1a73e8; --bg:#f6f8fa; --tx:#1b2430; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,Segoe UI,Roboto,sans-serif; color:var(--tx); background:var(--bg); }
+  .wrap { max-width:580px; margin:0 auto; padding:32px 20px 60px; }
+  h1 { font-size:1.55rem; margin:16px 0 8px; }
+  .sub { color:#5b6672; font-size:.96rem; margin-bottom:20px; line-height:1.5; }
+  .beta { display:inline-block; background:#fff3e0; color:#b26a00; border:1px solid #ffd699;
+          border-radius:6px; padding:2px 10px; font-size:.82rem; font-weight:600; vertical-align:middle; }
+  .promo-note {
+    background:#eef5ff; border:1px solid #c6dcff; border-radius:10px;
+    padding:14px 16px; margin-bottom:20px; font-size:.92rem; line-height:1.5; color:#183a6e;
+  }
+  .card { background:#fff; border:1px solid #e3e8ee; border-radius:12px; padding:24px; margin-bottom:20px; }
+  .price { font-size:1.45rem; font-weight:700; }
+  .price small { font-size:.98rem; font-weight:400; color:#5b6672; }
+  .base { color:#5b6672; font-size:.9rem; margin-top:4px; line-height:1.45; }
+  label { display:block; margin:14px 0 4px; font-weight:600; font-size:.92rem; }
+  input, select { width:100%; padding:10px 12px; font-size:1rem; border:1px solid #c8d0da; border-radius:8px; }
+  input:focus, select:focus { outline:2px solid var(--acc); border-color:var(--acc); }
+  .hint { color:#5b6672; font-size:.85rem; margin-top:4px; line-height:1.4; }
+  .agree { display:flex; gap:10px; align-items:flex-start; margin-top:18px; font-size:.9rem; line-height:1.45; font-weight:400; }
+  .agree input { width:18px; height:18px; margin-top:2px; flex:none; }
+  button { margin-top:16px; width:100%; padding:13px; font-size:1.02rem; font-weight:600;
+           color:#fff; background:var(--acc); border:0; border-radius:8px; cursor:pointer; }
+  button.sec { background:#f1f4f8; color:#1b2430; border:1px solid #c8d0da; margin-top:8px; }
+  button:disabled { background:#9bb8e0; cursor:not-allowed; }
+  .err { color:#c62828; margin-top:10px; font-size:.92rem; min-height:1.2em; }
+  .foot { color:#5b6672; font-size:.85rem; margin-top:18px; line-height:1.5; }
+  .req-box {
+    background:#f8fafc; border:1px solid #d5dfe9; border-radius:10px; padding:18px;
+  }
+  .req-box h3 { margin:0 0 8px; font-size:1.1rem; color:#1b2430; }
+  .req-box pre {
+    background:#fff; border:1px solid #e1e6ed; border-radius:8px; padding:12px;
+    font-family:Consolas,monospace; font-size:.85rem; white-space:pre-wrap; margin:12px 0;
+  }
+  .btn-link {
+    display:block; width:100%; text-align:center; padding:12px 16px; border-radius:8px;
+    background:var(--acc); color:#fff !important; text-decoration:none; font-weight:600;
+  }
+  a { color:var(--acc); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p><a href="/">&larr; На главную</a></p>
+  <h1>Связь с разработчиком</h1>
+  <div class="sub">Вопросы о возможностях, установке, совместимости, лицензировании и работе программы.</div>
+  <div class="promo-note">На сайте нет магазина, формы заказа и оплаты. Условия лицензирования обсуждаются с разработчиком отдельно.</div>
+  <div class="card"><div class="price">Как обратиться</div>
+    <p class="base">По технической проблеме укажите версию, формат файла и кратко опишите ситуацию. По вопросам лицензии достаточно описать задачу. Рабочие картограммы и персональные данные не отправляйте без необходимости и разрешения.</p>
+    <a class="btn-link" href="mailto:support@kartedit.ru?subject=КартЭдит%20—%20техническая%20поддержка">Написать разработчику</a>
+    <p class="hint">Электронная почта: <a href="mailto:support@kartedit.ru">support@kartedit.ru</a>. Кнопка откроет почтовую программу; письмо отправляете вы.</p>
+  </div>
+  <div class="foot"><a href="/download">Загрузка</a> · <a href="/checksum">Проверка файла</a> · <a href="/privacy">Политика ПДн</a> · <a href="/offer">Лицензирование и архив</a> · <a href="/requisites">Контакты</a></div>
+</div>
+</body>
+</html>
